@@ -45,6 +45,8 @@ Análise da relação entre temperatura e receita de sorvetes por meio de regres
 
 ### Google Colab
 
+A base contém 500 registros e duas variáveis: `Temperature` e `Revenue`. O gráfico de dispersão apresenta uma associação positiva entre temperatura e receita, com a reta de regressão linear em vermelho.
+
 [ABRIR PROJETO NO GOOGLE COLAB](https://colab.research.google.com/github/giovannaferreira304-stack/Giovanna-Ferreira22/blob/main/Ice_Cream_Giovanna.ipynb) · [Notebook](Ice_Cream_Giovanna.ipynb) · [Base CSV](Ice%20Cream.csv)
 
 ### Excel
