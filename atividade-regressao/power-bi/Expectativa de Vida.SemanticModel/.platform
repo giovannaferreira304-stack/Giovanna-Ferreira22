@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Expectativa de Vida"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "5ddab2c3-7149-4036-b24a-c33e350803ae"
+  }
+}

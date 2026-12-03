@@ -1,0 +1,12 @@
+{
+  "name": "Expectativa de vida",
+  "dataColors": [
+    "#187C83",
+    "#9D4E36",
+    "#344A73",
+    "#76663A"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#142F3C",
+  "tableAccent": "#187C83"
+}
