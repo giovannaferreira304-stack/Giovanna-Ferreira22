@@ -39,6 +39,16 @@ Dashboard de empresas multimodais.
 
 <img src="https://github.com/user-attachments/assets/a2dc0a34-96b0-4221-afa5-d841c3928811" alt="Atividade — parte 5" width="900">
 
+## Certificado do curso Power BI
+
+**Aplicação do Power BI para Aprimoramento da Gestão — Enap**
+
+- Carga horária: 25 horas
+- Período: 18/11/2026 a 26/11/2026
+- Nota final: 97
+
+[Visualizar certificado em PDF](C%C3%B3pia%20de%20DOC-20261126-WA0000.pdf)
+
 ## Gráficos de dispersão — Ice Cream (Colab e Excel)
 
 Análise da relação entre temperatura e receita de sorvetes por meio de regressão linear.
@@ -117,5 +127,4 @@ O arquivo PBIX, a base original e a captura do painel ainda precisam ser adicion
 ## Outros materiais acadêmicos
 
 - [Atividade baseada nos dados — Excel](Atividade%20baseada%20nos%20dados.xlsx)
-- [Documento PDF](C%C3%B3pia%20de%20DOC-20261126-WA0000.pdf)
 
