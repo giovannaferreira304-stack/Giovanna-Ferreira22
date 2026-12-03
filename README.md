@@ -63,6 +63,16 @@ A base contém 500 registros e duas variáveis: `Temperature` e `Revenue`. O gr�
 
 [Acessar a planilha com a análise](Ice_Cream_Giovanna.xlsx)
 
+| Indicador | Resultado |
+|---|---:|
+| Dias analisados | 500 |
+| Inclinação | 21,4420 |
+| Intercepto | 44,2968 |
+| Correlação | 0,9898 |
+| R² | 0,9798 |
+
+Temperaturas mais altas estão associadas a receitas maiores. A equação estimada é Receita = 21,4420 × Temperatura + 44,2968.
+
 ## Dashboard de investimentos captados — SEADE
 
 Projeto de análise de investimentos com Power BI.
