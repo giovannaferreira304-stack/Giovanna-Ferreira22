@@ -1,38 +1,119 @@
-# Repositório de Atividades
+# Informática Aplicada à Logística
 
-*Disciplina:* Informática Aplicada à Logística
+Portfólio de atividades acadêmicas — Giovanna Ferreira.
 
----
+Trabalhos desenvolvidos com Excel, Power BI, Python e Google Colab.
 
-## 1. Apresentação Pessoal em Equipe
+## Apresentação pessoal em equipe
 
-<img src="https://github.com/user-attachments/assets/5b272824-4792-489a-b9d8-c821a77c285d" alt="Apresentação pessoal em equipe (Canva)" width="700">
+<img src="https://github.com/user-attachments/assets/5b272824-4792-489a-b9d8-c821a77c285d" alt="Apresentação pessoal em equipe" width="900">
 
----
+## Limpeza de dados — ANTT Transportes Multimodais
 
-## 2. Power BI
+Preparação e filtragem da base de operadores de transporte multimodal para análise.
 
-📊 [Abrir arquivo: empresasMultimodais.pbix](https://github.com/giovannaferreira304-stack/Giovanna-Ferreira22/blob/main/empresasMultimodais.pbix)
+- [Acessar a planilha Excel](operador_transporte_multimodal_2808%20-%20Copia.xlsx%20GIOVANNA.xlsx)
+- [Acessar a base original CSV](operador_transporte_multimodal.csv)
 
-<img src="https://github.com/user-attachments/assets/70bfb13a-73ed-4b3e-a475-6d76259e59e9" alt="Dashboard Power BI - Empresas Multimodais" width="700">
+<img src="https://github.com/user-attachments/assets/3dbfc82d-872d-4831-9075-6c1e3bcfbd1f" alt="Base de dados e filtragem" width="900">
 
----
+## Análise de dados ANTT via Power BI
 
-## 3. Atividades: Respondendo as Perguntas
+Dashboard de empresas multimodais.
 
-📄 [Baixar planilha: operador_transporte_multimodal_2808 (Giovanna).xlsx](https://github.com/giovannaferreira304-stack/Giovanna-Ferreira22/raw/refs/heads/main/operador_transporte_multimodal_2808%20-%20Copia.xlsx%20GIOVANNA.xlsx)
+[Baixar o projeto Power BI](empresasMultimodais.pbix)
 
-<img src="https://github.com/user-attachments/assets/37c69776-a26d-4791-88d4-41b437f43715" alt="Atividade - parte 1" width="700">
+<img src="https://github.com/user-attachments/assets/70bfb13a-73ed-4b3e-a475-6d76259e59e9" alt="Dashboard de empresas multimodais" width="900">
 
-<img src="https://github.com/user-attachments/assets/b14bc6ee-e15f-4608-a224-98ab025fae3d" alt="Atividade - parte 2" width="700">
+## Atividades — Respondendo às perguntas
 
-<img src="https://github.com/user-attachments/assets/e1a74452-b4c5-42a8-ac4e-f70c38c627f4" alt="Atividade - parte 3" width="700">
+[Planilha da atividade](operador_transporte_multimodal_2808%20-%20Copia.xlsx%20GIOVANNA.xlsx)
 
-<img src="https://github.com/user-attachments/assets/9dcf63a0-d48e-4833-b241-ee6d1c63a647" alt="Atividade - parte 4" width="700">
+<img src="https://github.com/user-attachments/assets/37c69776-a26d-4791-88d4-41b437f43715" alt="Atividade — parte 1" width="900">
 
-<img src="https://github.com/user-attachments/assets/a2dc0a34-96b0-4221-afa5-d841c3928811" alt="Atividade - parte 5" width="700">
+<img src="https://github.com/user-attachments/assets/b14bc6ee-e15f-4608-a224-98ab025fae3d" alt="Atividade — parte 2" width="900">
 
-## 3. Arquivo Original de Filtragem
+<img src="https://github.com/user-attachments/assets/e1a74452-b4c5-42a8-ac4e-f70c38c627f4" alt="Atividade — parte 3" width="900">
 
-📁 [Abrir arquivo: operador_transporte_multimodal.csv](https://github.com/giovannaferreira304-stack/Giovanna-Ferreira22/blob/main/operador_transporte_multimodal.csv)
-<img width="1661" height="728" alt="image" src="https://github.com/user-attachments/assets/3dbfc82d-872d-4831-9075-6c1e3bcfbd1f" />
+<img src="https://github.com/user-attachments/assets/9dcf63a0-d48e-4833-b241-ee6d1c63a647" alt="Atividade — parte 4" width="900">
+
+<img src="https://github.com/user-attachments/assets/a2dc0a34-96b0-4221-afa5-d841c3928811" alt="Atividade — parte 5" width="900">
+
+## Gráficos de dispersão — Ice Cream (Colab e Excel)
+
+Análise da relação entre temperatura e receita de sorvetes por meio de regressão linear.
+
+### Google Colab
+
+[ABRIR PROJETO NO GOOGLE COLAB](https://colab.research.google.com/github/giovannaferreira304-stack/Giovanna-Ferreira22/blob/main/Ice_Cream_Giovanna.ipynb) · [Notebook](Ice_Cream_Giovanna.ipynb) · [Base CSV](Ice%20Cream.csv)
+
+### Excel
+
+[Acessar a planilha com a análise](Ice_Cream_Giovanna.xlsx)
+
+## Dashboard de investimentos captados — SEADE
+
+Projeto de análise de investimentos com Power BI.
+
+- [Projeto Power BI](Investimentos-Dashboard/bi.pbix)
+- [Base de dados](Investimentos-Dashboard/piesp_captados.csv)
+- [Planilha Excel](Atividade_Investimentos_Giovanna.xlsx)
+- [Versão adicional do Power BI](PowerBI_Investimentos_Giovanna.pbix)
+- [Assistir ao vídeo de demonstração](Investimentos-Dashboard/Gravando%202026-11-13%20203414.mp4)
+
+## Dados sobre expectativa de vida — Power BI
+
+Três visualizações: evolução de 1950 a 2023, comparação entre países em 2023 e ganho em anos no período.
+
+O Brasil passou de 48,5 para 75,8 anos; o ganho foi de 27,3 anos.
+
+[Projeto Power BI (PBIP)](atividade-regressao/power-bi/expectativa-de-vida.pbip) · [Base CSV](atividade-regressao/dados/life-expectancy.csv)
+
+![Prévia do painel de expectativa de vida](atividade-regressao/painel-expectativa-de-vida.png)
+
+## Regressão linear — Desempenho dos estudantes (Google Colab)
+
+### Objetivo
+
+Analisar a associação entre horas de estudo e notas de prova com Python, pandas e scikit-learn.
+
+### Resultados obtidos
+
+| Indicador | Resultado |
+|---|---:|
+| Observações | 200 |
+| Inclinação | 1,6341 |
+| Intercepto | 23,6184 |
+| R² na amostra | 0,6033 |
+
+[ABRIR PROJETO NO GOOGLE COLAB](https://colab.research.google.com/github/giovannaferreira304-stack/Giovanna-Ferreira22/blob/main/atividade-regressao/regressao-colab.ipynb) · [Notebook com gráficos e saídas](atividade-regressao/regressao-colab.ipynb)
+
+## Regressão linear — Desempenho dos estudantes (Excel)
+
+[Acessar a planilha com gráfico de dispersão](atividade-regressao/regressao-excel.xlsx) · [Base CSV](atividade-regressao/dados/student_exam_scores.csv)
+
+**Equação:** nota estimada = 23,6184 + 1,6341 × horas de estudo.
+
+Excel e Colab utilizam os mesmos 200 registros e o mesmo modelo de regressão simples, apresentando resultados equivalentes. O ajuste explica 60,33% da variação das notas na amostra.
+
+[Metodologia, fontes e uso de IA](atividade-regressao/README.md)
+
+## Power BI com figuras — Multas vencidas e não pagas
+
+Atividade de análise de multas por UF e tipo de veículo.
+
+| Indicador | Quantidade |
+|---|---:|
+| Multas | 26.520 |
+| São Paulo | 25.657 |
+| Outras UFs | 863 |
+
+[Documentação e instruções](powerbi-multas/README.md) · [Tabela dimensional](powerbi-multas/dim_uf.csv)
+
+O arquivo PBIX, a base original e a captura do painel ainda precisam ser adicionados.
+
+## Outros materiais acadêmicos
+
+- [Atividade baseada nos dados — Excel](Atividade%20baseada%20nos%20dados.xlsx)
+- [Documento PDF](C%C3%B3pia%20de%20DOC-20261126-WA0000.pdf)
+
