@@ -4,6 +4,15 @@ Portfólio de atividades acadêmicas — Giovanna Ferreira.
 
 Trabalhos desenvolvidos com Excel, Power BI, Python e Google Colab.
 
+## Ferramentas e competências desenvolvidas
+
+- **Excel:** organização, limpeza, filtragem e análise de dados; construção de planilhas e gráficos.
+- **Power BI:** criação de dashboards e visualização de indicadores para apoiar a análise de dados.
+- **Python e Google Colab:** exploração de dados com pandas e aplicação de regressão linear com scikit-learn.
+- **Bases de dados:** utilização de arquivos CSV e planilhas como fontes para análises.
+
+Os projetos abaixo reúnem atividades acadêmicas e exercícios práticos realizados durante a formação em Logística.
+
 ## Navegação
 
 - [Apresentação pessoal em equipe](#apresentação-pessoal-em-equipe)
