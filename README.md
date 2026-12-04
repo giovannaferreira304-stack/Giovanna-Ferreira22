@@ -222,9 +222,10 @@ Atividade de análise de multas por UF e tipo de veículo.
 
 [Documentação e instruções](powerbi-multas/README.md) · [Tabela dimensional](powerbi-multas/dim_uf.csv)
 
-**Pendência:** o arquivo PBIX, a base original e a captura do painel ainda precisam ser adicionados.
+[Base de dados (CSV)](multas_vencidas_nao_pagas.csv)
+
+**Pendência:** o arquivo PBIX e a captura do painel ainda precisam ser adicionados.
 
 ## Outros materiais acadêmicos
 
 - [Atividade baseada nos dados — Excel](Atividade%20baseada%20nos%20dados.xlsx)
-
