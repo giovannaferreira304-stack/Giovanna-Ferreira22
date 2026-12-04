@@ -104,6 +104,18 @@ Projeto de análise de investimentos com Power BI.
 - [Base de dados](Investimentos-Dashboard/piesp_captados.csv)
 - [Planilha Excel](Atividade_Investimentos_Giovanna.xlsx)
 - [Versão adicional do Power BI](PowerBI_Investimentos_Giovanna.pbix)
+
+### Organização da análise no Excel
+
+A planilha reúne a base de investimentos captados e cinco abas de análise:
+
+1. **Setores:** quantidade de anúncios por setor.
+2. **Anos:** quantidade de anúncios por ano.
+3. **Regiões:** distribuição dos anúncios por região administrativa.
+4. **Meses:** quantidade de anúncios por mês.
+5. **Municípios:** quantidade de anúncios por município.
+
+A base contém campos como data e ano do anúncio, empresa, município, região, descrição do investimento e setor. Essa organização permite explorar os investimentos por diferentes recortes geográficos e temporais.
 - [Assistir ao vídeo de demonstração](Investimentos-Dashboard/Gravando%202026-11-13%20203414.mp4)
 
 ## Dados sobre expectativa de vida — Power BI
