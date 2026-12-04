@@ -99,9 +99,13 @@ Análise da relação entre temperatura e receita de sorvetes por meio de regres
 
 A base contém 500 registros e duas variáveis: `Temperature` e `Revenue`. O gráfico de dispersão apresenta uma associação positiva entre temperatura e receita, com a reta de regressão linear em vermelho.
 
+<img src="print_sorvete_colab.png" alt="Gráfico de dispersão do sorvete no Colab" width="900">
+
 [ABRIR PROJETO NO GOOGLE COLAB](https://colab.research.google.com/github/giovannaferreira304-stack/Giovanna-Ferreira22/blob/main/Ice_Cream_Giovanna.ipynb) · [Notebook](Ice_Cream_Giovanna.ipynb) · [Base CSV](Ice%20Cream.csv)
 
 ### Excel
+
+<img src="print_sorvete_excel.png" alt="Gráfico de dispersão do sorvete no Excel" width="900">
 
 [Acessar a planilha com a análise](Ice_Cream_Giovanna.xlsx)
 
@@ -223,3 +227,4 @@ Atividade de análise de multas por UF e tipo de veículo.
 ## Outros materiais acadêmicos
 
 - [Atividade baseada nos dados — Excel](Atividade%20baseada%20nos%20dados.xlsx)
+
