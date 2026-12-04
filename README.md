@@ -1,174 +1,117 @@
-# Informática Aplicada à Logística
-
-Portfólio de atividades acadêmicas — Giovanna Ferreira.
-
-Trabalhos desenvolvidos com Excel, Power BI, Python e Google Colab.
-
-## Ferramentas e competências desenvolvidas
-
-- **Excel:** organização, limpeza, filtragem e análise de dados; construção de planilhas e gráficos.
-- **Power BI:** criação de dashboards e visualização de indicadores para apoiar a análise de dados.
-- **Python e Google Colab:** exploração de dados com pandas e aplicação de regressão linear com scikit-learn.
-- **Bases de dados:** utilização de arquivos CSV e planilhas como fontes para análises.
-
-Os projetos abaixo reúnem atividades acadêmicas e exercícios práticos realizados durante a formação em Logística.
-
-## Navegação
-
-- [Apresentação pessoal em equipe](#apresentação-pessoal-em-equipe)
-- [Limpeza de dados — ANTT Transportes Multimodais](#limpeza-de-dados--antt-transportes-multimodais)
-- [Análise de dados ANTT via Power BI](#análise-de-dados-antt-via-power-bi)
-- [Atividades — Respondendo às perguntas](#atividades--respondendo-às-perguntas)
-- [Certificado do curso Power BI](#certificado-do-curso-power-bi)
-- [Gráficos de dispersão — Ice Cream](#gráficos-de-dispersão--ice-cream-colab-e-excel)
-- [Dashboard de investimentos captados — SEADE](#dashboard-de-investimentos-captados--seade)
-- [Dados sobre expectativa de vida — Power BI](#dados-sobre-expectativa-de-vida--power-bi)
-- [Regressão linear — Desempenho dos estudantes](#regressão-linear--desempenho-dos-estudantes-google-colab)
-- [Power BI com figuras — Multas vencidas e não pagas](#power-bi-com-figuras--multas-vencidas-e-não-pagas)
-- [Outros materiais acadêmicos](#outros-materiais-acadêmicos)
-
+# Informática-aplicada-a-logística
+Trabalhos de informática e logística
 ## Apresentação pessoal em equipe
+<img width="1204" height="675" alt="image" src="https://github.com/user-attachments/assets/5d0ad490-683b-4436-9b33-ef3add0e3550" />
+link: https://canva.link/6ffmjot4cbf1fur
 
-<img src="https://github.com/user-attachments/assets/5b272824-4792-489a-b9d8-c821a77c285d" alt="Apresentação pessoal em equipe" width="900">
 
-## Limpeza de dados — ANTT Transportes Multimodais
+## Limpeza tabela ANTT TRANSPORTES MULTIMODAIS
+Baixei a tabela e realizei a limpeza dos dados para pode fazer os gráficos no Power BI
 
-Preparação e filtragem da base de operadores de transporte multimodal para análise.
+[Clique aqui para ver a tabela do excel](https://centropaulasouza-my.sharepoint.com/:x:/r/personal/maria_silva1375_aluno_cps_sp_gov_br/Documents/Trabalho%20de%20logistica.xlsx?d=w45e1e9d30dd74db1924823193e7a098f&csf=1&web=1&e=vV1qED&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMH0)
 
-- [Acessar a planilha Excel](operador_transporte_multimodal_2808%20-%20Copia.xlsx%20GIOVANNA.xlsx)
-- [Acessar a base original CSV](operador_transporte_multimodal.csv)
-
-<img src="https://github.com/user-attachments/assets/3dbfc82d-872d-4831-9075-6c1e3bcfbd1f" alt="Base de dados e filtragem" width="900">
 
 ## Análise de dados ANTT via Power BI
+Dashboard respondendo as perguntas:
+Quais cidades possuem empresas multimodais?
 
-Dashboard de empresas multimodais.
+(Analisando as empresas, resolvi comparar a quantidade de empresas de São José dos Campos e Manaus)
+Quantas empresas aderiram ao decreto?
+Quantas empresas estão certificadas até determinado ano?
+<img width="1357" height="737" alt="image" src="https://github.com/user-attachments/assets/db753e86-bf4f-4e19-9775-a7dace69c385" />
 
-[Baixar o projeto Power BI](empresasMultimodais.pbix)
+#  Limpeza tabela TRANSPORTES EMPRESAS DO BRASIL PARA O PERU
+Baixei a tabela e realizei a limpeza dos dados para pode fazer os gráficos no Power BI
+Na mesma realizei 4 gráficos:
+Razão social por tráfego
+Razão social por capacidade
+Razão social por veículos
+Razão social por situação da ligação
 
-<img src="https://github.com/user-attachments/assets/70bfb13a-73ed-4b3e-a475-6d76259e59e9" alt="Dashboard de empresas multimodais" width="900">
+[Clique aqui para ver a tabela do excel](https://github.com/dmariagessika-cmd/Inform-tica-aplicada-a-log-stica/commit/70d848f060cc7505738166ddf6c5716d5fa44aaf
+)
 
-## Atividades — Respondendo às perguntas
 
-[Planilha da atividade](operador_transporte_multimodal_2808%20-%20Copia.xlsx%20GIOVANNA.xlsx)
+<img width="1133" height="694" alt="image" src="https://github.com/user-attachments/assets/4eb23540-6a4e-46a7-8eec-473c7182abc6" />
 
-<img src="https://github.com/user-attachments/assets/37c69776-a26d-4791-88d4-41b437f43715" alt="Atividade — parte 1" width="900">
+Prova - questão 1 - 13/11 <img width="1920" height="1077" alt="image" src="https://github.com/user-attachments/assets/daa134e0-e9a5-4e2d-a676-da2e516dd45a" />
 
-<img src="https://github.com/user-attachments/assets/b14bc6ee-e15f-4608-a224-98ab025fae3d" alt="Atividade — parte 2" width="900">
+## Certificado curso Power BI
 
-<img src="https://github.com/user-attachments/assets/e1a74452-b4c5-42a8-ac4e-f70c38c627f4" alt="Atividade — parte 3" width="900">
+![Certificado curso Power BI](certificado-aplicacao-do-power-bi-para-aprimoramento-da-gestao.pdf)
 
-<img src="https://github.com/user-attachments/assets/9dcf63a0-d48e-4833-b241-ee6d1c63a647" alt="Atividade — parte 4" width="900">
+## Gráficos de dispersão (Colab e Excel) Ice-Cream Kaggle
 
-<img src="https://github.com/user-attachments/assets/a2dc0a34-96b0-4221-afa5-d841c3928811" alt="Atividade — parte 5" width="900">
+Google Colab
 
-## Certificado do curso Power BI
+[CLIQUE AQUI PARA ACESSAR MEU PROJETO](https://colab.research.google.com/drive/1k4pqXSMediCkqc_C3tUyBQ7gpblaSe2L)
+<img width="1078" height="697" alt="image" src="https://github.com/user-attachments/assets/f3733caa-779d-4e34-b498-e7a8afbbbb81" />
 
-**Aplicação do Power BI para Aprimoramento da Gestão — Enap**
+Excel
 
-- Carga horária: 25 horas
-- Período: 18/11/2026 a 26/11/2026
-- Nota final: 97
+<img width="1051" height="657" alt="image" src="https://github.com/user-attachments/assets/ca9d3502-82d5-4782-9127-be988ed5e244" />
 
-[Visualizar certificado em PDF](C%C3%B3pia%20de%20DOC-20261126-WA0000.pdf)
 
-## Gráficos de dispersão — Ice Cream (Colab e Excel)
 
-Análise da relação entre temperatura e receita de sorvetes por meio de regressão linear.
+## Vídeo de Demonstração do Power BI - Bandeiras e Mapa, onde mostra a interação das bandeiras com o mapa
 
-### Google Colab
+Confira a gravação de tela apresentando o funcionamento do Observatório de Inovação:
 
-A base contém 500 registros e duas variáveis: `Temperature` e `Revenue`. O gráfico de dispersão apresenta uma associação positiva entre temperatura e receita, com a reta de regressão linear em vermelho.
+[▶️ Assistir ao vídeo de demonstração](https://drive.google.com/file/d/1DOM4jgeMIcW_bUFrW456V_RoNzITpF_G/view?usp=sharing)
 
-[ABRIR PROJETO NO GOOGLE COLAB](https://colab.research.google.com/github/giovannaferreira304-stack/Giovanna-Ferreira22/blob/main/Ice_Cream_Giovanna.ipynb) · [Notebook](Ice_Cream_Giovanna.ipynb) · [Base CSV](Ice%20Cream.csv)
+# Dados sobre expectativa de vida (Power BI e Excel)
 
-### Excel
+[Planilha no Excel Online](https://centropaulasouza-my.sharepoint.com/:x:/g/personal/maria_silva1375_aluno_cps_sp_gov_br/cQqzlSGjncrMRbi4t3Jf05LXEgUBY2pLLV3uIXlkEEaj-W624w)
 
-[Acessar a planilha com a análise](Ice_Cream_Giovanna.xlsx)
+Baixei a tabela e realizei a limpeza dos dados para pode fazer os gráficos no Power BI
+Na mesma realizei 3 gráficos:
 
-| Indicador | Resultado |
-|---|---:|
-| Dias analisados | 500 |
-| Inclinação | 21,4420 |
-| Intercepto | 44,2968 |
-| Correlação | 0,9898 |
-| R² | 0,9798 |
+Países com maior expectativa de vida
 
-Temperaturas mais altas estão associadas a receitas maiores. A equação estimada é Receita = 21,4420 × Temperatura + 44,2968.
+Evolução de expectativa de vida ao longos dos anos
 
-## Dashboard de investimentos captados — SEADE
+Número de países registrados por ano
 
-Projeto de análise de investimentos com Power BI.
+<img width="1222" height="875" alt="image" src="https://github.com/user-attachments/assets/f6ca0e57-26eb-4b16-9b44-decbf53cb44b" />
 
-- [Projeto Power BI](Investimentos-Dashboard/bi.pbix)
-- [Base de dados](Investimentos-Dashboard/piesp_captados.csv)
-- [Planilha Excel](Atividade_Investimentos_Giovanna.xlsx)
-- [Versão adicional do Power BI](PowerBI_Investimentos_Giovanna.pbix)
 
-### Organização da análise no Excel
 
-A planilha reúne a base de investimentos captados e cinco abas de análise:
+# Projeto de Regressão Linear - Desempenho dos Estudantes (Google Colab)
 
-1. **Setores:** quantidade de anúncios por setor.
-2. **Anos:** quantidade de anúncios por ano.
-3. **Regiões:** distribuição dos anúncios por região administrativa.
-4. **Meses:** quantidade de anúncios por mês.
-5. **Municípios:** quantidade de anúncios por município.
+## Objetivo
+Desenvolver um modelo de Regressão Linear utilizando Python e Google Colab para analisar e prever o desempenho acadêmico dos estudantes.
 
-A base contém campos como data e ano do anúncio, empresa, município, região, descrição do investimento e setor. Essa organização permite explorar os investimentos por diferentes recortes geográficos e temporais.
-- [Assistir ao vídeo de demonstração](Investimentos-Dashboard/Gravando%202026-11-13%20203414.mp4)
+## Ferramentas utilizadas
+- Python
+- Google Colab
+- Pandas
 
-## Dados sobre expectativa de vida — Power BI
 
-Três visualizações: evolução de 1950 a 2023, comparação entre países em 2023 e ganho em anos no período.
+## Resultados obtidos
+- R²: 0.8537
+- MSE: 7.7618
+- RMSE: 2.786
 
-O Brasil passou de 48,5 para 75,8 anos; o ganho foi de 27,3 anos.
+## Acesso ao projeto no Google Colab
 
-[Projeto Power BI (PBIP)](atividade-regressao/power-bi/expectativa-de-vida.pbip) · [Base CSV](atividade-regressao/dados/life-expectancy.csv)
+[CLIQUE AQUI PARA ACESSAR MEU PROJETO](https://colab.research.google.com/drive/1VjjuRA718_OpDfsHYwp2AKM9Gr08Ku96?usp=sharing)
+<img width="690" height="502" alt="image" src="https://github.com/user-attachments/assets/05e08e7d-b13f-45b2-92f8-2c1962ac0945" />
 
-![Prévia do painel de expectativa de vida](atividade-regressao/painel-expectativa-de-vida.png)
 
-## Regressão linear — Desempenho dos estudantes (Google Colab)
 
-### Objetivo
+# Projeto de Regressão Linear - Desempenho dos Estudantes (Excel)
 
-Analisar a associação entre horas de estudo e notas de prova com Python, pandas e scikit-learn.
+[acessar gráfico dispersao estudantes](https://centropaulasouza-my.sharepoint.com/:x:/g/personal/maria_silva1375_aluno_cps_sp_gov_br/cQrtqo7MYdTnT6Pc6zlfcQbjEgUB7GU8O0eu_7I7NMtZuA3SMA)
 
-### Resultados obtidos
+<img width="1707" height="665" alt="image" src="https://github.com/user-attachments/assets/9fe399a0-033b-40a0-af25-51e64c9c4305" />
 
-| Indicador | Resultado |
-|---|---:|
-| Observações | 200 |
-| Inclinação | 1,6341 |
-| Intercepto | 23,6184 |
-| R² na amostra | 0,6033 |
+Não, os gráficos são ficaram iguais, O do Excel é uma regressão linear simples, que usa só as horas de estudo como variável explicativa e todos os 200 alunos. Resultado: Nota = 23,62 + 1,63 × horas, com R² = 0,60.
+Já o do Google Colab é uma regressão linear que mostrou maior análise, que usa horas de estudo, horas de sono, frequência e notas anteriores, treinada com 80% dos dados e avaliada em 20% (conjunto de teste). Resultado: R² = 0,85
 
-[ABRIR PROJETO NO GOOGLE COLAB](https://colab.research.google.com/github/giovannaferreira304-stack/Giovanna-Ferreira22/blob/main/atividade-regressao/regressao-colab.ipynb) · [Notebook com gráficos e saídas](atividade-regressao/regressao-colab.ipynb)
 
-## Regressão linear — Desempenho dos estudantes (Excel)
 
-[Acessar a planilha com gráfico de dispersão](atividade-regressao/regressao-excel.xlsx) · [Base CSV](atividade-regressao/dados/student_exam_scores.csv)
+## Apresentação do vídeo da prova 13-11
 
-**Equação:** nota estimada = 23,6184 + 1,6341 × horas de estudo.
 
-Excel e Colab utilizam os mesmos 200 registros e o mesmo modelo de regressão simples, apresentando resultados equivalentes. O ajuste explica 60,33% da variação das notas na amostra.
 
-[Metodologia, fontes e uso de IA](atividade-regressao/README.md)
-
-## Power BI com figuras — Multas vencidas e não pagas
-
-Atividade de análise de multas por UF e tipo de veículo.
-
-| Indicador | Quantidade |
-|---|---:|
-| Multas | 26.520 |
-| São Paulo | 25.657 |
-| Outras UFs | 863 |
-
-[Documentação e instruções](powerbi-multas/README.md) · [Tabela dimensional](powerbi-multas/dim_uf.csv)
-
-**Pendência:** o arquivo PBIX, a base original e a captura do painel ainda precisam ser adicionados.
-
-## Outros materiais acadêmicos
-
-- [Atividade baseada nos dados — Excel](Atividade%20baseada%20nos%20dados.xlsx)
+[▶️ ASSISTA AO VÍDEO DA APRESENTAÇÃO](https://drive.google.com/file/d/1oMYwNj2f73Fhv7DpyhayIcKAWK5WXMJ7/view?usp=sharing)
