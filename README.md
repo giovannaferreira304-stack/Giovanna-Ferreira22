@@ -4,6 +4,20 @@ Portfólio de atividades acadêmicas — Giovanna Ferreira.
 
 Trabalhos desenvolvidos com Excel, Power BI, Python e Google Colab.
 
+## Navegação
+
+- [Apresentação pessoal em equipe](#apresentação-pessoal-em-equipe)
+- [Limpeza de dados — ANTT Transportes Multimodais](#limpeza-de-dados--antt-transportes-multimodais)
+- [Análise de dados ANTT via Power BI](#análise-de-dados-antt-via-power-bi)
+- [Atividades — Respondendo às perguntas](#atividades--respondendo-às-perguntas)
+- [Certificado do curso Power BI](#certificado-do-curso-power-bi)
+- [Gráficos de dispersão — Ice Cream](#gráficos-de-dispersão--ice-cream-colab-e-excel)
+- [Dashboard de investimentos captados — SEADE](#dashboard-de-investimentos-captados--seade)
+- [Dados sobre expectativa de vida — Power BI](#dados-sobre-expectativa-de-vida--power-bi)
+- [Regressão linear — Desempenho dos estudantes](#regressão-linear--desempenho-dos-estudantes-google-colab)
+- [Power BI com figuras — Multas vencidas e não pagas](#power-bi-com-figuras--multas-vencidas-e-não-pagas)
+- [Outros materiais acadêmicos](#outros-materiais-acadêmicos)
+
 ## Apresentação pessoal em equipe
 
 <img src="https://github.com/user-attachments/assets/5b272824-4792-489a-b9d8-c821a77c285d" alt="Apresentação pessoal em equipe" width="900">
@@ -132,9 +146,8 @@ Atividade de análise de multas por UF e tipo de veículo.
 
 [Documentação e instruções](powerbi-multas/README.md) · [Tabela dimensional](powerbi-multas/dim_uf.csv)
 
-O arquivo PBIX, a base original e a captura do painel ainda precisam ser adicionados.
+**Pendência:** o arquivo PBIX, a base original e a captura do painel ainda precisam ser adicionados.
 
 ## Outros materiais acadêmicos
 
 - [Atividade baseada nos dados — Excel](Atividade%20baseada%20nos%20dados.xlsx)
-
