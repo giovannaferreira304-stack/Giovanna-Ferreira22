@@ -69,9 +69,13 @@ Dashboard de empresas multimodais.
 
 ## Limpeza de dados e Power BI — Empresas de transporte do Brasil para o Peru
 
-_Em construção._
+Atividade em dupla com Géssika: limpeza da base de empresas de transporte do Brasil para o Peru e gráficos no Excel.
 
-<!-- FALTA: sua planilha limpa, 4 gráficos (razão social por tráfego, capacidade, veículos e situação) e o print -->
+[Acessar a planilha Excel](empresas_brasil_peru1.xlsx)
+
+Gráficos gerados em Python a partir da planilha:
+
+<img src="graficos_peru.png" alt="Gráficos por tráfego, situação da ligação, capacidade e veículos" width="900">
 
 ## Prova — Questão 1 (13/11)
 
@@ -115,9 +119,11 @@ Temperaturas mais altas estão associadas a receitas maiores. A equação estima
 
 ## Vídeo de demonstração do Power BI — Bandeiras e mapa
 
-_Em construção._
+Painel interativo com mapa por UF e tabela com siglas e bandeiras.
 
-<!-- FALTA: link do seu vídeo -->
+[Baixar o projeto Power BI](bandeiras_PRONTO_1.pbix)
+
+<!-- FALTA: link do vídeo -->
 
 ## Dados sobre expectativa de vida — Power BI
 
@@ -146,13 +152,33 @@ Analisar a associação entre horas de estudo e notas de prova com Python, panda
 
 [ABRIR PROJETO NO GOOGLE COLAB](https://colab.research.google.com/github/giovannaferreira304-stack/Giovanna-Ferreira22/blob/main/atividade-regressao/regressao-colab.ipynb) · [Notebook com gráficos e saídas](atividade-regressao/regressao-colab.ipynb)
 
+### Regressão linear múltipla
+
+Modelo com horas de estudo, horas de sono, frequência e notas anteriores, treinado com 80% dos dados e avaliado em 20%.
+
+| Indicador | Resultado no teste |
+|---|---:|
+| R² | 0,8537 |
+| MSE | 7,7618 |
+| RMSE | 2,7860 |
+
+[Código em Python](regressao_multipla.py)
+
+<img src="regressao_multipla.png" alt="Notas reais e previstas pela regressão múltipla" width="900">
+
 ## Regressão linear — Desempenho dos estudantes (Excel)
 
 [Acessar a planilha com gráfico de dispersão](atividade-regressao/regressao-excel.xlsx) · [Base CSV](atividade-regressao/dados/student_exam_scores.csv)
 
+[Planilha com gráfico de dispersão e regressão](grafico_dispersao_regressao.xlsx)
+
+<img src="print_regressao_dados.png" alt="Dados dos estudantes no Excel" width="900">
+
+<img src="print_regressao_grafico.png" alt="Gráfico de dispersão e regressão linear" width="900">
+
 **Equação:** nota estimada = 23,6184 + 1,6341 × horas de estudo.
 
-Excel e Colab utilizam os mesmos 200 registros e o mesmo modelo de regressão simples, apresentando resultados equivalentes. O ajuste explica 60,33% da variação das notas na amostra.
+Na regressão simples, Excel e Colab utilizam os mesmos 200 registros e apresentam resultados equivalentes. O ajuste explica 60,33% da variação das notas na amostra.
 
 [Metodologia, fontes e uso de IA](atividade-regressao/README.md)
 
