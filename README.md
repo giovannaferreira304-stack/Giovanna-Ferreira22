@@ -79,9 +79,7 @@ Gráficos gerados em Python a partir da planilha:
 
 ## Prova — Questão 1 (13/11)
 
-_Em construção._
-
-<!-- FALTA: print da sua resposta -->
+<img src="print_prova_questao1.png" alt="Painel de investimentos captados no estado de São Paulo" width="900">
 
 ## Certificado do curso Power BI
 
@@ -184,9 +182,7 @@ Na regressão simples, Excel e Colab utilizam os mesmos 200 registros e apresent
 
 ## Apresentação em vídeo da prova (13/11)
 
-_Em construção._
-
-<!-- FALTA: link do seu vídeo -->
+[▶️ Assistir ao vídeo](Gravando%202026-11-13%20203414.mp4)
 
 ## Dashboard de investimentos captados — SEADE
 
